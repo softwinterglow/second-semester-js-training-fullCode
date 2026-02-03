@@ -1,0 +1,38 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: rebeccapurple; */
+    align-content: center;
+    height: 100vh;
+}
+
+
+#form{
+    
+    box-shadow: 10px 5px 5px rgb(228, 221, 221);
+    height: 300px;
+    width: 310px;
+    border-radius: 3px;
+    padding: 30px;
+}
+
+.error{
+    color: red;
+    display: none;
+}
+.pwError{
+    color: red;
+}
+#signUpBtn{
+    padding: 5px;
+    margin-left: 12px;
+    background-color: red;
+    width: 90%;
+    color: white;
+    font-size: larger;
+    margin-top: 20px;
+}
+input{
+    width: 280px;
+}

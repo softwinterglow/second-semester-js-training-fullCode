@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+           
+             <div class="box">
+                 <img src="1000_F_1500665193_bFhJ5ukbViAwf4ItCIDuJHNpjaGo5KuY.webp" alt="">
+                <h3 class="title">avhddb dhdbd </h3>
+                 <p class="description">dbdbb dhd hd dnd </p>
+                 <p class="price">$7898</p>
+           </div>
+
+    </div>
+    
+    <script src="">
+    let container = document.getElementsByClassName("container")[0];
+
+fetch("https://fakestoreapi.com/products")
+    .then((res) => res.json())
+    .then((data) => {
+        let newHtmlWithData = data.map((value) => {
+            return `
+                <div class="box">
+                    <img src="${value.image}" alt="">
+                    <h3 class="title">${value.title}</h3>
+                    <p class="description">${value.description.slice(0, 100)}</p>
+                    <p class="price">$${value.price}</p>
+                </div>`;
+        });
+
+        container.innerHTML = newHtmlWithData.join('');
+    });
+    </script>
+</body>
+</html>
